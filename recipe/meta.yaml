@@ -3,7 +3,7 @@
 
 package:
   name: r-wdi
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: dd6cd05bace1d6f50e5774e0a80da30140da3713a6a09b80635ae60e2212d3fa
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
